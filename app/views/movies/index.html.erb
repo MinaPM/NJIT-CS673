@@ -1,0 +1,27 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Movies" %>
+
+<h1>Movies</h1>
+
+<div id="movies">
+  <% @movies.each do |movie| %>
+    <%= render movie %>
+    <p>
+  <%= link_to "Show this movie", movie, style: "
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+  ", 
+  onmouseover: "this.style.backgroundColor='#45a049'", 
+  onmouseout: "this.style.backgroundColor='#4CAF50'" %>
+</p>
+  <% end %>
+</div>
+
+<%= link_to "New movie", new_movie_path %>

@@ -1,0 +1,25 @@
+<div id="<%= dom_id(movie) %>" style="
+  border: 1px solid #ccc; 
+  padding: 16px; 
+  margin-bottom: 16px; 
+  border-radius: 8px; 
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+  display: inline-block
+">
+  <h2 style="
+    margin-top: 0; 
+    margin-bottom: 12px; 
+    font-size: 1.5em;
+  "><%= movie.title %></h2>
+
+  <ul style="
+    list-style: none; 
+    padding: 0; 
+    margin: 0;
+  ">
+    <li style="margin-bottom: 8px;"><strong>Rating:</strong> <%= movie.rating %></li>
+    <li style="margin-bottom: 8px;"><strong>Description:</strong> <%= movie.description %></li>
+    <li style="margin-bottom: 8px;"><strong>Release Date:</strong> <%= movie.release_date %></li>
+  </ul>
+</div>
